@@ -9,3 +9,7 @@ Página web feita como desafio de seleção. Usa JavaScript para consultar a Ric
 ## Como explorar localmente
 
 Abra `index.html` em um navegador ou sirva a pasta com um servidor HTTP local. É necessária conexão à internet para consultar a API e carregar as imagens.
+
+## Origem do projeto
+
+Este projeto foi desenvolvido originalmente na minha conta anterior, [`lualgoritmo`](https://github.com/lualgoritmo/desafio_zupp_luciano). Trouxe o repositório para esta conta com o histórico de commits preservado.
